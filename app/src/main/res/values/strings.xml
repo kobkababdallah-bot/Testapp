@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">InkFlow</string>
+    <string name="mode_web">Web</string>
+    <string name="mode_canvas">Canvas</string>
+    <string name="input_stylus_only">Stylus Draw · Hand Scroll</string>
+    <string name="input_touch_draw">Touch + Stylus Draw</string>
+    <string name="url_placeholder">Enter URL or search web...</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_forward">Navigate forward</string>
+    <string name="cd_reload">Reload page</string>
+    <string name="cd_fullscreen">Toggle full screen</string>
+    <string name="cd_import_photo">Import photo to annotate</string>
+    <string name="cd_reset_view">Reset canvas zoom and pan</string>
+    <string name="cd_drag_toolbar">Drag floating toolbar</string>
+    <string name="cd_pen_tool">Pen tool</string>
+    <string name="cd_highlighter_tool">Highlighter tool</string>
+    <string name="cd_eraser_tool">Eraser tool</string>
+    <string name="cd_size_indicator">Adjust stroke thickness</string>
+    <string name="cd_undo">Undo stroke</string>
+    <string name="cd_redo">Redo stroke</string>
+    <string name="cd_clear_all">Clear all ink on page</string>
+    <string name="cd_settings">InkFlow settings</string>
+    <string name="cd_collapse_all">Auto-collapse toolbar</string>
+    <string name="cd_power">Pause or resume ink overlay</string>
+    <string name="cd_collapse_lower">Collapse or expand lower tools</string>
+    <string name="cd_edge_tab">Open quick menu or expand toolbar</string>
+    <string name="cd_expand_toolbar">Expand full InkFlow toolbar</string>
+    <string name="cd_arrange_done">Finish arranging toolbar icons</string>
+    <string name="accessibility_service_label">InkFlow Stylus Overlay &amp; Finger Passthrough</string>
+    <string name="accessibility_service_summary">Allows stylus writing over any app while fingers scroll underneath</string>
+    <string name="accessibility_service_description">InkFlow uses Accessibility to display a floating stylus ink layer over fullscreen apps, forward 1-finger scrolling and 2-finger pinch gestures to underlying apps while you write with an S Pen, remember ink per app, and capture screenshots with ink.</string>
+    <string name="mode_overlay_hub">Overlay</string>
+    <string name="cd_save_png">Save screenshot with ink as PNG</string>
+</resources>

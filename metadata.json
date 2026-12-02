@@ -1,0 +1,6 @@
+{
+  "name": "InkFlow",
+  "description": "Zero-lag stylus and S Pen writing and annotation app with native finger scrolling, six pressure-sensitive pen engines, scribble and hold-to-erase, infinite canvas gestures, and customizable floating toolbar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
