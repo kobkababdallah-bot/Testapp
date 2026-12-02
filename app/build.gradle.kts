@@ -1,4 +1,5 @@
 import com.google.gms.googleservices.GoogleServicesPlugin.MissingGoogleServicesStrategy
+import java.util.Base64
 
 plugins {
   alias(libs.plugins.android.application)
@@ -6,6 +7,24 @@ plugins {
   alias(libs.plugins.google.devtools.ksp)
   alias(libs.plugins.secrets)
   alias(libs.plugins.google.services)
+}
+
+// Ensure debug.keystore exists in clean CI checkouts (e.g. GitHub Actions where debug.keystore is gitignored)
+val debugKeystoreFile = file("${rootDir}/debug.keystore")
+val debugKeystoreB64File = file("${rootDir}/debug.keystore.base64")
+if (!debugKeystoreFile.exists() && debugKeystoreB64File.exists()) {
+  val cleanB64 = debugKeystoreB64File.readText().trim().replace("\\s".toRegex(), "")
+  debugKeystoreFile.writeBytes(Base64.getDecoder().decode(cleanB64))
+}
+tasks.matching { it.name == "preBuild" || it.name == "validateSigningDebug" }.configureEach {
+  val ks = debugKeystoreFile
+  val b64 = debugKeystoreB64File
+  doFirst {
+    if (!ks.exists() && b64.exists()) {
+      val cleanB64 = b64.readText().trim().replace("\\s".toRegex(), "")
+      ks.writeBytes(Base64.getDecoder().decode(cleanB64))
+    }
+  }
 }
 
 android {
